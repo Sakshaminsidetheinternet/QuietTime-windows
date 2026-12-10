@@ -72,7 +72,8 @@ Tracking starts when the application launches. Use **Not Measure** to stop colle
 ## Project layout
 
 ```text
-QuietTime/
+.
+├── .gitignore
 ├── CMakeLists.txt
 ├── build.bat
 ├── LICENSE
